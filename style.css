@@ -1,0 +1,463 @@
+body {
+    margin: 0;
+    color: #211b18;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.header {
+    background-color: white;
+    padding: 5px 7%;
+    height: 55px;
+}
+
+.logo {
+    color: #211b18;
+    font-size: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.navigation {
+    float: right;
+    margin-top: 20px;
+}
+
+.navigation a {
+    color: #211b18;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.hero {
+    background-image: url("banner-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 480px;
+    padding: 120px 7% 0;
+    color: white;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 14px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c69b79;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+
+.feature-table {
+    width: 86%;
+    margin: 45px auto;
+    border-spacing: 20px;
+}
+
+.feature {
+    width: 50%;
+    height: 270px;
+    padding: 20px;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.feature-one {
+    background-image: url("ads-img1.jpg");
+}
+
+.feature-two {
+    background-image: url("ads-img2.jpg");
+}
+
+.feature h2 {
+    font-size: 25px;
+}
+
+.feature a,
+.story a {
+    display: inline-block;
+    color: white;
+    text-decoration: underline;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.content {
+    width: 86%;
+    margin: 50px auto;
+}
+
+.heading {
+    text-align: center;
+    margin: 55px 0 25px;
+}
+
+.heading p {
+    color: #b99a7d;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.heading h2 {
+    font-size: 23px;
+    border-bottom: 2px solid #c69b79;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.products {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+.products td {
+    width: 25%;
+}
+
+.products img {
+    width: 100%;
+    height: 260px;
+}
+
+.products h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.products p {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.stars {
+    color: #c69b79;
+}
+
+.discount {
+    background-image: url("discount-img.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 230px;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    margin: 50px 0;
+}
+
+.discount h2 {
+    font-size: 28px;
+}
+
+.discount .button {
+    background-color: #c69b79;
+    color: white;
+}
+
+.stories {
+    width: 100%;
+    border-spacing: 20px;
+    margin-top: 50px;
+}
+
+.story {
+    width: 50%;
+    height: 250px;
+    color: white;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.story-one {
+    background-image: url("ads-img3.jpg");
+}
+
+.story-two {
+    background-image: url("ads-img4.jpg");
+}
+
+.story-three {
+    background-image: url("ads-img5.jpg");
+}
+
+.story-four {
+    background-image: url("ads-img6.jpg");
+}
+
+.story h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.reservation {
+    width: 100%;
+    background-color: #f1f1f1;
+    padding: 15px;
+}
+
+.reservation-table {
+    width: 100%;
+    border-spacing: 8px 0;
+}
+
+.form-column {
+    width: 50%;
+    padding: 20px;
+    background-color: #f1f1f1;
+    vertical-align: top;
+}
+
+.form-column label {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-input {
+    width: 95%;
+    padding: 10px;
+    margin: 5px 0 10px;
+    border: 1px solid #cccccc;
+    background-color: white;
+}
+
+.form-column h3 {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.form-column textarea {
+    width: 95%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    background-color: white;
+}
+
+.center {
+    text-align: center;
+}
+
+.reservation-time {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.reservation-time h3 {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.reservation-time input,
+.reservation-time label {
+    display: inline-block;
+}
+
+.reservation-time label {
+    font-weight: bold;
+}
+
+.payment-cards {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 10px auto 15px;
+}
+
+.terms {
+    margin: 10px 0;
+}
+
+.terms input,
+.terms label {
+    display: inline-block;
+}
+
+.terms label {
+    font-weight: bold;
+}
+
+.send {
+    display: block;
+    width: 100%;
+    background-color: #c69b79;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.footer {
+    background-image: url("footer-img.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 30px 5%;
+}
+
+.footer-table {
+    width: 100%;
+    border-spacing: 15px 0;
+}
+
+.footer-table td {
+    width: 25%;
+    padding: 5px 10px;
+    vertical-align: top;
+}
+
+.footer-table h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: white;
+}
+
+.footer-table p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 5px 0;
+    color: #b99a7d;
+}
+
+.hours {
+    width: 100%;
+    text-align: left;
+    font-size: 12px;
+    border-spacing: 0 4px;
+}
+
+.hours th,
+.hours td {
+    padding: 2px 0;
+    color: white;
+}
+
+.hours .day {
+    width: 50%;
+    text-align: left;
+}
+
+.hours .availability {
+    width: 50%;
+    text-align: right;
+}
+
+.footer-table p.post-title {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.footer-table p.post-date {
+    color: #c69b79;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.footer-table p.contact-info {
+    color: #b99a7d;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    width: 65%;
+    height: 25px;
+    border: none;
+    padding: 5px;
+}
+
+.search-button {
+    height: 35px;
+    padding: 0 15px;
+    background-color: #c69b79;
+    border: none;
+    font-weight: bold;
+}
+
+.footer-table p.location-title {
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer-table td p {
+    color: #b99a7d;
+}
+
+.footer-table td p.location-title {
+    color: white;
+}
+
+.footer-bottom {
+    background-color: #1b100e;
+    color: white;
+    padding: 8px 7%;
+}
+
+.footer-bottom-table {
+    width: 100%;
+    border-spacing: 0;
+}
+
+.footer-bottom-table td {
+    width: 33.33%;
+    vertical-align: middle;
+}
+
+.footer-logo {
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.social-icons {
+    text-align: center;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    margin: 0 5px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.copyright {
+    text-align: right;
+    font-size: 12px;
+    margin: 0;
+}
